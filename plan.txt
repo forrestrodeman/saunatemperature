@@ -1,0 +1,24 @@
+on pi
+	* even two minutes
+	* get temps and rh 
+	* get processor temp and voltage 
+	* write to log file
+	* send log file to server
+
+on server
+	* odd two minutes
+	* make last 6 hour plots
+	* make last 24 hour plots
+
+	* every 10 minutes, starting at **:01:00
+	* make last week plots
+	
+	* every hour, starting at **:05:00
+	* make last month plots
+
+	* every 6 hours, starting at **:30:00
+	* make this year and other years plots (with you are here pointer)
+	* generate scoreboard (highest 5 temperatures with +- 6 hour prominence) 
+
+	*** For all plots
+	*** label max / min values 
